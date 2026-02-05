@@ -39,7 +39,7 @@ After preparing the dataset, the data was manually added into **Power BI Report 
 - A dataset connection was created  
 - Data types were updated for correct calculations  
 - Calculated fields were implemented  
-- A matrix-based report layout was designed  
+- A table-based report layout was designed  
 - Summary totals were displayed for quick insights  
 
 ---
@@ -50,12 +50,12 @@ To enhance reporting and business analysis, calculated fields were added, includ
 - **Total Sale**  
 - **Total Profit**  
 
-These calculated measures were used in matrix totals and category summaries.
+These calculated measures were used in table totals and category summaries.
 
 ---
 
 ## 📑 Report Design & Visualization  
-The report is designed using a **Matrix Table Visualization** with hierarchical grouping:
+The report is designed using a **Table Visualization** with hierarchical grouping:
 
 ### Grouping Structure  
 - **Category Group**: Accessories, Electronics, Fashion  
@@ -80,7 +80,7 @@ The report highlights important business findings such as:
 
 ## 📊 Report Results Summary  
 
-| Metric                | Value         |
+| Table                | Value         |
 |-----------------------|--------------|
 | Total Sale            | ₹47,332,554   |
 | Total Profit          | ₹5,810,081    |
@@ -108,17 +108,22 @@ Some key features of this report include:
 
 ---
 
-## 📄 Report  
-Add your report screenshot or output file inside a folder named **report**:
+## 📄 Report
 
-```html
-<img src="image_1.png" alt="Retail Sales Report" width="800">
+Screenshots and exported outputs are available in the **`report`** folder:
+
+![Retail Sales Report](image_1.png)
+<!-- ![Another Page](report/page2.png) -->
 
 ---
 
 ## 👤 Author
-**Gunjan Saini**  
-📧 Email: gunjansaini7405@mail.com <br>
-<a href="https://www.linkedin.com/in/gunjansaini-da" target="_blank">
-  🔗 LinkedIn Profile
-</a>
+
+  **Gunjan Saini**
+
+- 📧 **Email**: [gunjansaini7405@gmail.com](mailto:gunjansaini7405@gmail.com)  
+- 🔗 **LinkedIn**: [Gunjan Saini](https://www.linkedin.com/in/gunjansaini-da)
+
+---
+
+Thanks for checking out the project! Feedback is always welcome. 🚀
